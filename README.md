@@ -1,20 +1,27 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hey%20There!&height=100&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:8b5cf6,100:ec4899&height=190&section=header&text=Yash%20Nigam&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn" alt="Yash Nigam" />
 </p>
-
-<h1 align="center">Yash Nigam</h1>
-<h3 align="center">Full-Stack Developer | MERN | DevOps | System Design</h3>
 
 <p align="center">
-  Building scalable systems, solving hard DSA problems, and shipping real products.
+  <a href="https://github.com/coderboy-yash">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Go+%E2%80%A2+Microservices+%E2%80%A2+Distributed+Systems;Kafka+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+gRPC;AWS+%E2%80%A2+Docker+%E2%80%A2+Kubernetes;Agentic+AI+%E2%80%A2+LangGraph+%E2%80%A2+RAG;Codeforces+Expert+%E2%80%A2+1000%2B+DSA+problems" alt="Typing intro" />
+  </a>
 </p>
 
-## 🧠 About Me
+<p align="center">
+  <a href="Yash-Nigam-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/yash911/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yashnigam.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://codeforces.com/profile/nigamy911"><img src="https://img.shields.io/badge/Codeforces-Expert-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Expert" /></a>
+</p>
 
-* 🎓 Integrated **B.Tech + M.Tech** in IT @ IIIT Gwalior (2021–2026)
-* 💻 Full-stack engineer with strong **backend & systems** focus
-* 🚀 I enjoy building **production-grade APIs**, scalable services, and clean UI
-* 🔍 Currently deep-diving into **FastAPI, Django, Java backend systems & AI (RAG)**
+## 👋 About Me
+
+* 💼 **Backend Developer @ Genesys International**, Mumbai: Go services and APIs for large datasets, deployed on AWS
+* 🎓 Integrated **B.Tech + M.Tech** in IT, **IIIT Gwalior** (2021–2026)
+* 🧩 I like building systems that stay correct under load: **microservices, event streaming, real-time matching**
+* 🤖 Also building **agentic AI** apps with LangGraph and RAG
+* 🏆 **Expert** on Codeforces · **3★** on CodeChef · **1000+** problems and **1700+** rating on LeetCode
 
 ---
 
@@ -40,97 +47,66 @@ https://github.com/user-attachments/assets/b1980789-b0f1-4958-82ea-4e2202e59203
 
 ---
 
-## ⚙️ Tech Stack
+## 🛠️ Tech Stack
 
-### 🧠 Backend & Systems
+**Languages**
 
-[![Backend](https://skillicons.dev/icons?i=python,fastapi,django,java,spring,nodejs,express)](https://skillicons.dev)
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go,py,java,ts,js,cpp&perline=12" alt="Languages" /></a>
 
-### 🎨 Frontend
+**Backend & Distributed Systems**
 
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,js,ts)](https://skillicons.dev)
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,spring,kafka&perline=12" alt="Backend" /></a>
+<br/>
+<img src="https://img.shields.io/badge/REST%20APIs-0ea5e9?style=flat-square" /> <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square" /> <img src="https://img.shields.io/badge/Microservices-8b5cf6?style=flat-square" /> <img src="https://img.shields.io/badge/Event--Driven-ec4899?style=flat-square" /> <img src="https://img.shields.io/badge/System%20Design-f59e0b?style=flat-square" />
 
-### 🤖 AI / ML
+**Databases**
 
-[![AI](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql&perline=12" alt="Databases" /></a>
 
-* LLMs • RAG • LangChain • FAISS • Embeddings • Prompt Engineering
+**Cloud & DevOps**
 
-### ☁️ DevOps & Tools
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,prometheus,linux,git&perline=12" alt="Cloud and DevOps" /></a>
 
-[![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,linux)](https://skillicons.dev)
+**Generative & Agentic AI**
 
----
+<img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/LangGraph-1c3c3c?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/LangChain-1c3c3c?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge" /> <img src="https://img.shields.io/badge/AI%20Agents-db2777?style=for-the-badge" /> <img src="https://img.shields.io/badge/Vector%20DBs-0891b2?style=for-the-badge" />
 
-## 🚀 Featured Projects
+**Frontend**
 
-### 🔹 ProxyPulse – High-Performance External API Proxy
-
-**FastAPI • Async • MinIO (S3)**
-
-* Generic API proxy with <10ms overhead
-* Async request/response archiving (zero latency impact)
-* Dynamic provider routing via environment config
-
-➡️ *Backend architecture + performance engineering*
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=12" alt="Frontend" /></a>
 
 ---
 
-### 🔹 Codify – Scalable Online Judge Platform
+## 🚀 More Projects
 
-**React • Node.js • Docker • Kubernetes**
-
-* Multi-language code execution platform
-* Auto-scaling compiler servers using K8s HPA
-* Cloud-native, production-grade system design
-
-➡️ *Systems + infra + scalability*
-
----
-
-### 🔹 Mutual Fund RAG Assistant
-
-**Python • LangChain • FAISS • LLMs**
-
-* Retrieval-Augmented Generation for finance Q&A
-* Accurate, context-aware responses using vector search
-
-➡️ *AI done the right way*
+| Project | What it is | Stack |
+|---|---|---|
+| 🏦 [**Yash Bank**](https://github.com/coderboy-yash/banking-ai-agent) | Agentic AI banking assistant that answers questions about spending and balances; concurrent-safe fund transfers | Go • LangGraph • Groq • PostgreSQL • React |
+| ⚖️ [**Codify**](https://github.com/coderboy-yash/online-judge-with-kubernetes) | Online judge with auto-scaling compiler servers, 99% uptime | React • Node.js • Docker • Kubernetes |
+| 💳 [**Payments Platform**](https://github.com/coderboy-yash/spring-boot-payments-platform) | Fintech-style microservices with double-entry accounting and Kafka events | Java • Spring Boot • Kafka • Docker |
+| 🛰️ [**ProxyPulse**](https://github.com/coderboy-yash/api-interceptor-proxy) | API proxy that archives requests and responses to S3 asynchronously | FastAPI • Async • MinIO |
+| 📈 [**Mutual Fund RAG Assistant**](https://github.com/coderboy-yash/mutual-fund-rag-assistant) | Document-grounded answers to mutual fund questions | Python • LangChain • FAISS |
+| 🔁 [**cloud-init → Butane**](https://github.com/coderboy-yash/cloud-init-to-butane-transpiler) | Converts cloud-init configs to Butane for Flatcar Linux | Go |
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=coderboy-yash&show_icons=true&theme=tokyonight" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coderboy-yash&layout=compact&theme=tokyonight" height="165" />
-
----
-
-## 🤝 Connect With Me
-
-<div>
-  <a href="https://www.linkedin.com/in/yash-nigam" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
-  </a>
-  <a href="mailto:yashnigam.dev@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" />
-  </a>
-  <a href="https://leetcode.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=leetcode" height="40" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=coderboy-yash&theme=tokyonight" width="100%" alt="GitHub contributions" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=coderboy-yash&theme=tokyonight" height="165" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=coderboy-yash&theme=tokyonight" height="165" alt="Most committed languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=coderboy-yash&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
-### 👨‍💼 Recruiter?
+<p align="center">
+  <b>📄 <a href="Yash-Nigam-Resume.pdf">Download my resume</a></b> &nbsp;·&nbsp; Open to backend, full-stack, cloud and AI engineering conversations
+</p>
 
-> 📄 **Resume:** Coming from real projects, real systems, real scale
->
-> 👉 *FastAPI • Java • React • AI • Cloud-native engineering*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=E0F2FE,BAE6FD,7DD3FC&height=120&section=footer" alt="footer" />
-
-<!--
-    Thanks for stopping by.
-    If you care about clean architecture and real engineering — we’ll get along.
--->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:8b5cf6,100:0ea5e9&height=120&section=footer" alt="footer" />
