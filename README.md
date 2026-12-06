@@ -20,13 +20,15 @@
 
 ## ⭐ Highlighted Project: Dispatch Engine
 
-<a href="[https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine](https://github.com/user-attachments/assets/b1980789-b0f1-4958-82ea-4e2202e59203)">
+<a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine">
   <img src="assets/dispatch-engine.gif" width="100%" alt="Dispatch Engine demo: one engine plugs into any app; a BiteRush order gets a rider in 5 seconds and is tracked live to delivery" />
 </a>
 
 <p align="center">
-  🎬 <b><a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine/blob/main/docs/demo/dispatch-engine-showcase.mp4">Watch the full 75-second video</a></b> &nbsp;·&nbsp; 💻 <b><a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine">View the code</a></b>
+  🎬 <b>Full 75-second video below</b> &nbsp;·&nbsp; 💻 <b><a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine">View the code</a></b>
 </p>
+
+https://github.com/user-attachments/assets/b1980789-b0f1-4958-82ea-4e2202e59203
 
 **Real-time rider dispatch, as an API.** Go • Kafka • PostgreSQL • Redis • gRPC • React
 
