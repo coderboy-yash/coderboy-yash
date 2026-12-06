@@ -20,7 +20,7 @@
 
 ## ⭐ Highlighted Project: Dispatch Engine
 
-<a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine">
+<a href="[https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine](https://github.com/user-attachments/assets/b1980789-b0f1-4958-82ea-4e2202e59203)">
   <img src="assets/dispatch-engine.gif" width="100%" alt="Dispatch Engine demo: one engine plugs into any app; a BiteRush order gets a rider in 5 seconds and is tracked live to delivery" />
 </a>
 
