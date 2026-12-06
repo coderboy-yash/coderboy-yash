@@ -18,6 +18,26 @@
 
 ---
 
+## ⭐ Highlighted Project: Dispatch Engine
+
+<a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine">
+  <img src="assets/dispatch-engine.gif" width="100%" alt="Dispatch Engine demo: one engine plugs into any app; a BiteRush order gets a rider in 5 seconds and is tracked live to delivery" />
+</a>
+
+<p align="center">
+  🎬 <b><a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine/blob/main/docs/demo/dispatch-engine-showcase.mp4">Watch the full 75-second video</a></b> &nbsp;·&nbsp; 💻 <b><a href="https://github.com/coderboy-yash/Real-Time-Delivery-Dispatch-Engine">View the code</a></b>
+</p>
+
+**Real-time rider dispatch, as an API.** Go • Kafka • PostgreSQL • Redis • gRPC • React
+
+* Assigns the **best nearby rider in ~5 s** and tracks every order **live on a map**
+* **Language-independent:** any app or website plugs in over REST, WebSocket or gRPC
+* Built **2 client apps** to test it: food delivery (restaurants) and grocery delivery (dark stores)
+* **Fault-tolerant:** transactional outbox, fencing epochs, automatic rider reassignment
+* Load tested: **80 orders/s** bursts with zero lost orders, **p95 245 ms** live tracking
+
+---
+
 ## ⚙️ Tech Stack
 
 ### 🧠 Backend & Systems
